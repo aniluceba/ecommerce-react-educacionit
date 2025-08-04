@@ -1,0 +1,12 @@
+.App {
+  min-width: 400px;
+}
+
+.App .jumbotron {
+  background-color: purple;
+  color: white;
+}
+
+.App hr {
+  background-color: #eee;
+}
